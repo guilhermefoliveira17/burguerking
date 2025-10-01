@@ -1,0 +1,59 @@
+body{
+    font-family: Helvetica;
+    background-color: #f8dec5;
+    color: rgb(250, 192, 68);
+}
+.imagem{
+    width: 120px;
+    height: auto;
+    margin-left: 100px;
+    display: flex;
+}
+.cima{
+    background-color: rgb(109, 55, 11);
+    text-align: center;
+    border-radius: 20px;
+    width: 100%;
+}
+.navegacao{
+    color: rgb(66, 34, 7);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    margin-top: auto;
+}
+.fundo{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    border: solid rgb(66, 34, 7);
+}
+.texto{
+    text-align: center;
+}
+.rodape{
+    background-color: rgb(109, 55, 11);
+}
+.imagembaixo{
+    width: 120px;
+    margin-left: 47%;
+}
+h4{
+    color: black;
+}
+.link{
+    margin-top: 50px;
+    color: rgb(66, 34, 7);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    margin-left: 17%;
+}
+.introducao{
+    background-color: rgb(109, 55, 11);
+    border-radius: 20px;
+}
